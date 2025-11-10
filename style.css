@@ -6,7 +6,9 @@ body {
     background-repeat: no-repeat;
     background-attachment: fixed; /* Mantém a imagem fixa ao rolar */
     color: #ffffff; /* Garante que o texto padrão do body seja branco */
-}
+    font-family: "Delius", cursive;
+    font-weight: 500;
+    font-style: normal;}
 .geral {
     background-color: rgba(0, 0, 0, 0.6); /* Fundo escuro com opacidade */
     min-height: 100vh; /* Garante que o fundo cubra toda a altura da tela */
@@ -49,7 +51,7 @@ body {
 
 /* Ajuste para o texto dentro do input-group-text */
 .input-group-text {
-    color: #bb7ea2 !important;
+    color: #ffffff !important;
 }
 
 /* Estilo para o botão de fechar branco */
